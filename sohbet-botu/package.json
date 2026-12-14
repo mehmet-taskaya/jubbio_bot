@@ -1,0 +1,10 @@
+{
+  "name": "jubbio-sohbet-botu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jubbio için temel mesajlaşma botu",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": { "@jubbio/core": "^1.5.7" }
+}

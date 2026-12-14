@@ -1,0 +1,16 @@
+{
+  "name": "jubbio-muzik-botu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jubbio için yt-dlp destekli temel müzik botu",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/index.js",
+    "setup:ytdlp": "node scripts/install-ytdlp.js"
+  },
+  "dependencies": {
+    "@jubbio/core": "^1.5.7",
+    "@jubbio/voice": "^2.0.0"
+  }
+}
